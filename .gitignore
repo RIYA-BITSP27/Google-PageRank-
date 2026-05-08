@@ -1,0 +1,7 @@
+pagerank
+*.out
+*.exe
+.DS_Store
+.vscode/
+build/
+output/

@@ -7,6 +7,7 @@
   packages = [
     pkgs.docker
     pkgs.docker-compose
+    pkgs.gcc
   ];
   # Enable Docker
   services.docker = {
